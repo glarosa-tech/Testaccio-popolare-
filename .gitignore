@@ -1,0 +1,12 @@
+# Repo pubblico: traccia SOLO il sito, ignora tutto il resto del progetto
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/styles.css
+!/main.js
+!/assets/
+
+# junk di sistema (anche dentro assets/)
+.DS_Store
+**/.DS_Store
